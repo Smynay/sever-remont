@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3ed" />
+    <meta name="description" content="Ремонт квартир в Санкт-Петербурге с фиксированной сметой, договором и понятным графиком. Рассчитайте предварительную стоимость онлайн." />
+    <meta property="og:title" content="СЕВЕР — ремонт квартир в Санкт-Петербурге" />
+    <meta property="og:description" content="Косметический, капитальный и дизайнерский ремонт. Один руководитель проекта, прозрачная смета и контроль каждого этапа." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero.webp" />
+    <title>СЕВЕР — ремонт квартир в Санкт-Петербурге</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="/images/hero.webp" fetchpriority="high" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К основному содержанию</a>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#top" aria-label="СЕВЕР — на главную">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 31V8l14-5 14 5v23H4Z"/><path d="M11 31V13l7-3 7 3v18M18 10v21"/></svg>
+          <span>СЕВЕР<small>ремонт квартир</small></span>
+        </a>
+        <nav class="nav" id="main-nav" aria-label="Основная навигация">
+          <a href="#services">Услуги</a><a href="#projects">Интерьеры</a><a href="#process">Как работаем</a><a href="#contacts">Контакты</a>
+        </nav>
+        <a class="header__phone" href="tel:+78123854560">+7 (812) 385-45-60</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="top">
+        <div class="hero__copy">
+          <p class="location"><span aria-hidden="true"></span>Санкт-Петербург и область</p>
+          <h1>Ремонт, в котором всё по&nbsp;делу</h1>
+          <p class="hero__lead">От перепланировки до последней полки. Работаем по договору, держим смету и показываем каждый этап.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#calculator">Рассчитать стоимость<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+            <a class="text-link" href="#projects">Смотреть интерьеры</a>
+          </div>
+          <ul class="hero__facts" aria-label="Условия работы">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Смета в договоре</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Гарантия 3 года</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Фотоотчёты каждую неделю</li>
+          </ul>
+        </div>
+        <figure class="hero__media">
+          <img src="/images/hero.webp" width="1440" height="1800" alt="Светлая гостиная после ремонта с деревянной мебелью" fetchpriority="high" />
+          <figcaption><span>Квартира для жизни,<br>а не для картинки</span><small>Продумываем свет, хранение<br>и привычки семьи</small></figcaption>
+        </figure>
+      </section>
+
+      <section class="intro section container" aria-labelledby="intro-title">
+        <h2 id="intro-title">Сначала понимаем,<br>как вы живёте.<br><em>Потом ремонтируем.</em></h2>
+        <div class="intro__text">
+          <p>Не начинаем с выбора плитки. Задаём вопросы о вашем распорядке, планируем розетки и хранение, проверяем технические возможности дома.</p>
+          <p>Так ремонт становится не чередой компромиссов, а последовательным процессом с понятным результатом.</p>
+          <a class="text-link" href="#process">Познакомиться с процессом</a>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-heading"><h2 id="services-title">Три формата ремонта</h2><p>Объём работ определяем после замера.<br>Ниже — ориентиры для первичного расчёта.</p></div>
+          <div class="service-list">
+            <article class="service"><span class="service__number">01</span><div><h3>Косметический</h3><p>Обновим отделку, заменим напольное покрытие, двери и светильники. Без изменения инженерных систем.</p></div><div class="service__price"><strong>от 9 900 ₽/м²</strong><span>от 30 дней</span></div><a href="#calculator" aria-label="Рассчитать косметический ремонт" data-service="cosmetic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></article>
+            <article class="service"><span class="service__number">02</span><div><h3>Капитальный</h3><p>Заменим электрику и сантехнику, выровняем стены и пол, выполним чистовую отделку и установим двери.</p></div><div class="service__price"><strong>от 18 900 ₽/м²</strong><span>от 90 дней</span></div><a href="#calculator" aria-label="Рассчитать капитальный ремонт" data-service="capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></article>
+            <article class="service"><span class="service__number">03</span><div><h3>С дизайн-проектом</h3><p>Разработаем планировку и визуализации, подберём материалы, проведём ремонт и авторский надзор.</p></div><div class="service__price"><strong>от 25 900 ₽/м²</strong><span>срок после проекта</span></div><a href="#calculator" aria-label="Рассчитать ремонт с дизайн-проектом" data-service="design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></article>
+          </div>
+          <p class="price-note">Стоимость работ без черновых и чистовых материалов. Точную смету составим после бесплатного замера.</p>
+        </div>
+      </section>
+
+      <section class="section projects container" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><h2 id="projects-title">Решения для разных квартир</h2><p>Собрали типовые сценарии, которые можно адаптировать под вашу планировку.</p></div>
+        <div class="project-grid">
+          <article class="project project--large"><img src="/images/project-1.webp" width="1400" height="1050" alt="Белая кухня с каменной столешницей и варочной панелью"/><div class="project__caption"><div><h3>Светлая квартира для семьи</h3><p>Кухня-гостиная · натуральное дерево · скрытое хранение</p></div><span>Новостройка</span></div></article>
+          <article class="project"><img src="/images/project-2.webp" width="1000" height="1250" alt="Светлая гостиная с креслами и круглым журнальным столом"/><div class="project__caption"><div><h3>Гостиная в мягких тонах</h3><p>Кресла · круглый стол · спокойная палитра</p></div><span>Вторичное жильё</span></div></article>
+          <article class="project"><img src="/images/project-3.webp" width="1000" height="1250" alt="Гостиная с диваном и обеденной зоной у окна"/><div class="project__caption"><div><h3>Обеденная зона у окна</h3><p>Дневной свет · компактная мебель · открытая планировка</p></div><span>Капитальный ремонт</span></div></article>
+        </div>
+      </section>
+
+      <section class="calculator-section section" id="calculator" aria-labelledby="calculator-title">
+        <div class="container calculator-layout">
+          <div class="calculator-copy"><h2 id="calculator-title">Прикиньте бюджет<br>за пару минут</h2><p>Калькулятор учитывает площадь, состояние квартиры и формат работ. Результат — диапазон, а не публичная оферта.</p><div class="calculator-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5m0 4h.01M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z"/></svg><p>Для точной сметы инженер бесплатно приедет на замер и проверит состояние квартиры.</p></div></div>
+          <form class="calculator" id="estimate-form" novalidate>
+            <fieldset><legend>Что за квартира?</legend><div class="segmented"><label><input type="radio" name="property" value="new" checked/><span>Новостройка</span></label><label><input type="radio" name="property" value="old"/><span>Вторичка</span></label></div></fieldset>
+            <div class="field"><label for="area">Площадь квартиры, м²</label><input id="area" name="area" type="number" min="15" max="300" step="1" value="54" inputmode="numeric" aria-describedby="area-help area-error"/><small id="area-help">От 15 до 300 м²</small><p class="field-error" id="area-error" role="alert"></p></div>
+            <div class="field"><label for="repair-type">Формат ремонта</label><select id="repair-type" name="repairType"><option value="cosmetic">Косметический</option><option value="capital" selected>Капитальный</option><option value="design">С дизайн-проектом</option></select></div>
+            <div class="estimate" aria-live="polite"><span>Предварительная стоимость работ</span><output id="estimate-output" for="area repair-type">1 000 000 — 1 250 000 ₽</output><small>Материалы рассчитываются отдельно</small></div>
+            <button class="button button--primary button--wide" type="submit">Обсудить расчёт<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section process container" id="process" aria-labelledby="process-title">
+        <div class="section-heading"><h2 id="process-title">Вы всегда знаете,<br>что происходит в квартире</h2><p>Один руководитель проекта отвечает на вопросы и координирует всех специалистов.</p></div>
+        <ol class="steps">
+          <li><span>01</span><div><h3>Встречаемся и замеряем</h3><p>Обсуждаем задачи, осматриваем квартиру, проверяем коммуникации и документы.</p></div><small>1–2 дня</small></li>
+          <li><span>02</span><div><h3>Считаем и планируем</h3><p>Готовим подробную смету и график. После согласования фиксируем их в договоре.</p></div><small>3–5 дней</small></li>
+          <li><span>03</span><div><h3>Ремонтируем и отчитываемся</h3><p>Присылаем фото и короткие отчёты. Скрытые работы показываем до закрытия.</p></div><small>по графику</small></li>
+          <li><span>04</span><div><h3>Принимаем результат вместе</h3><p>Проверяем каждое помещение, устраняем замечания и передаём гарантийные документы.</p></div><small>гарантия 3 года</small></li>
+        </ol>
+      </section>
+
+      <section class="promise section" aria-labelledby="promise-title">
+        <div class="container promise__inner"><div><h2 id="promise-title">Без сюрпризов<br>в середине ремонта</h2><p>Изменения стоимости возможны только если вы решите добавить работы или мы вместе обнаружим скрытый дефект. Любое изменение сначала согласуем письменно.</p></div><ul><li><strong>Договор</strong><span>Этапы, стоимость и ответственность сторон</span></li><li><strong>Смета</strong><span>Каждая работа с объёмом и ценой</span></li><li><strong>График</strong><span>План по неделям и контрольные точки</span></li><li><strong>Гарантия</strong><span>3 года на выполненные работы</span></li></ul></div>
+      </section>
+
+      <section class="section faq container" aria-labelledby="faq-title">
+        <div class="section-heading"><h2 id="faq-title">Частые вопросы</h2><p>Если вашего вопроса нет в списке,<br><a class="text-link" href="#contacts">напишите нам</a>.</p></div>
+        <div class="faq-list">
+          <details><summary>Можно ли жить в квартире во время ремонта?<span aria-hidden="true"></span></summary><p>При косметическом ремонте отдельных комнат — обычно да. При капитальном ремонте всей квартиры комфортнее временно переехать: будут пыльные работы и отключения воды и электричества.</p></details>
+          <details><summary>Вы закупаете материалы?<span aria-hidden="true"></span></summary><p>Да, можем взять закупку и доставку на себя. Вы утверждаете материалы и бюджет заранее, мы передаём все чеки и гарантийные документы.</p></details>
+          <details><summary>Что делать, если захочется изменить проект?<span aria-hidden="true"></span></summary><p>Руководитель проекта рассчитает, как изменение повлияет на стоимость и сроки. Приступим к новым работам только после вашего письменного согласования.</p></details>
+          <details><summary>Работаете ли вы за пределами Санкт-Петербурга?<span aria-hidden="true"></span></summary><p>Да, выезжаем в ближайшие районы Ленинградской области. Возможность и условия работы в вашем локации уточнит менеджер.</p></details>
+          <details><summary>Можно прийти со своим дизайн-проектом?<span aria-hidden="true"></span></summary><p>Конечно. Инженер проверит проект перед началом работ, отметит технические риски и предложит корректировки, если они понадобятся.</p></details>
+        </div>
+      </section>
+
+      <section class="contact section" id="contacts" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-copy"><h2 id="contact-title">Начнём с вашей квартиры</h2><p>Оставьте контакты — подготовим письмо менеджеру. Или позвоните, если удобнее обсудить задачу сразу.</p><a class="contact-phone" href="tel:+78123854560">+7 (812) 385-45-60</a><span>Ежедневно, 9:00–21:00</span><address>Санкт-Петербург, наб. реки Мойки, 42<br><a href="mailto:hello@sever-remont.ru">hello@sever-remont.ru</a></address></div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field"><label for="name">Как к вам обращаться</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Например, Анна" required aria-describedby="name-error"/><p class="field-error" id="name-error" role="alert"></p></div>
+            <div class="field"><label for="phone">Номер телефона</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 999 123-45-67" required aria-describedby="phone-error"/><p class="field-error" id="phone-error" role="alert"></p></div>
+            <div class="field"><label for="comment">Коротко о квартире <span>необязательно</span></label><textarea id="comment" name="comment" rows="3" placeholder="Площадь, район и пожелания"></textarea></div>
+            <label class="consent"><input type="checkbox" name="consent" required/><span>Согласен на обработку данных для ответа на заявку</span></label><p class="field-error" id="consent-error" role="alert"></p>
+            <button class="button button--primary button--wide" type="submit">Подготовить заявку<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+            <p class="form-note">Откроется ваше почтовое приложение с заполненным письмом.</p><p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container footer__top"><a class="logo logo--footer" href="#top" aria-label="СЕВЕР — наверх"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 31V8l14-5 14 5v23H4Z"/><path d="M11 31V13l7-3 7 3v18M18 10v21"/></svg><span>СЕВЕР<small>ремонт квартир</small></span></a><p>Ремонт квартир<br>в Санкт-Петербурге</p><nav aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#projects">Интерьеры</a><a href="#calculator">Калькулятор</a><a href="#process">Как работаем</a></nav><div><a href="tel:+78123854560">+7 (812) 385-45-60</a><a href="mailto:hello@sever-remont.ru">hello@sever-remont.ru</a></div></div><div class="container footer__bottom"><span>© 2026 СЕВЕР</span><span>Информация на сайте не является публичной офертой</span><a href="#contacts">Обратная связь</a></div></footer>
+  </body>
+</html>
